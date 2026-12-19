@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path
+        name="downloads"
+        path="Download/" />
+    <external-files-path
+        name="app_downloads"
+        path="Download/" />
+    <cache-path
+        name="cache_downloads"
+        path="ytdl_temp/" />
+</paths>
