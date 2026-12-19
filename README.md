@@ -29,3 +29,17 @@ Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
 ---
 
 Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+
+### Publishing an Android APK
+
+Push a version tag such as `v1.0.0` to build a signed release APK and attach it
+to a GitHub Release. Configure these repository Actions secrets first:
+
+- `ANDROID_KEYSTORE_BASE64`: the Base64-encoded release keystore
+- `ANDROID_KEYSTORE_PASSWORD`: the keystore password
+- `ANDROID_KEY_ALIAS`: the signing key alias
+- `ANDROID_KEY_PASSWORD`: the signing key password
+
+Run `base64 -w 0 release-key.jks` to encode the keystore. A manual workflow run
+builds the APK and makes it available as an Actions artifact without publishing
+a GitHub Release.
